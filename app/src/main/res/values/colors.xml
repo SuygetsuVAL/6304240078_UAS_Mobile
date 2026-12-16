@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Presensio + UI/UX Pro Max Semantic Tokens -->
+    <color name="brand_ink">#FF0F172A</color>
+    <color name="primary_navy">#FF1E3A8A</color>
+    <color name="primary_navy_dark">#FF172554</color>
+    <color name="primary_blue">#FF2563EB</color>
+    <color name="primary_blue_soft">#FFEFF6FF</color>
+    <color name="accent_signal">#FFEA580C</color>
+    <color name="accent_signal_soft">#FFFFF7ED</color>
+
+    <!-- Surfaces & Neutrals (4.5:1+ contrast verified) -->
+    <color name="surface_bg">#FFF8FAFC</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="surface_subtle">#FFF1F5F9</color>
+    <color name="outline_subtle">#FFE2E8F0</color>
+    <color name="text_primary">#FF0F172A</color>
+    <color name="text_secondary">#FF475569</color>
+    <color name="text_muted">#FF64748B</color>
+
+    <!-- Skeleton -->
+    <color name="skeleton_base">#FFE2E8F0</color>
+    <color name="skeleton_soft">#FFF1F5F9</color>
+
+    <!-- Status Badges -->
+    <color name="status_open_bg">#FFDCFCE7</color>
+    <color name="status_open_text">#FF166534</color>
+    <color name="status_scheduled_bg">#FFFEF3C7</color>
+    <color name="status_scheduled_text">#FF92400E</color>
+    <color name="status_closed_bg">#FFF1F5F9</color>
+    <color name="status_closed_text">#FF475569</color>
+
+    <!-- Bottom Navigation -->
+    <color name="nav_indicator">#FFDBEAFE</color>
+    <color name="nav_inactive">#FF64748B</color>
+</resources>

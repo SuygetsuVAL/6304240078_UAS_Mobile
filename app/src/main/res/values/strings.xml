@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">QRious</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_products">Produk</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Product List Screen -->
+    <string name="products_header_title">Katalog Produk</string>
+    <string name="products_header_subtitle">Seminar dan lokakarya aktif di QRious</string>
+    <string name="products_loading">Memuat katalog dari server…</string>
+    <string name="products_empty">Belum ada produk yang tersedia saat ini.</string>
+    <string name="products_error_title">Gagal Memuat Data</string>
+    <string name="products_retry">Coba Lagi</string>
+    <string name="products_count_format">%1$d tersedia</string>
+    <string name="products_quota_format">Sisa %1$d dari %2$d kursi</string>
+    <string name="products_registered_format">%1$d terdaftar</string>
+    <string name="status_open">Terbuka</string>
+    <string name="status_scheduled">Terjadwal</string>
+    <string name="status_active">Aktif</string>
+    <string name="detail_close">Tutup</string>
+    <string name="detail_description_title">Tentang acara</string>
+    <string name="detail_quota_title">Ketersediaan kuota</string>
+
+    <!-- Developer Profile Screen -->
+    <string name="profile_header_title">Profil Developer</string>
+    <string name="profile_header_subtitle">Pengembang aplikasi mobile</string>
+    <string name="dev_name">Wan Nur Habibi</string>
+    <string name="dev_role">Android Developer</string>
+    <string name="dev_nim">NIM 6304240078</string>
+    <string name="dev_email">wnhabibi.business@gmail.com</string>
+    <string name="dev_phone">0895395870011</string>
+    <string name="dev_prodi">D4 RPL</string>
+    <string name="dev_jurusan">Teknik Informatika</string>
+    <string name="dev_kampus">Politeknik Negeri Bengkalis</string>
+
+    <string name="label_nama">Nama lengkap</string>
+    <string name="label_email">Email</string>
+    <string name="label_no_hp">No. HP</string>
+    <string name="label_prodi">Program studi</string>
+    <string name="label_jurusan">Jurusan</string>
+    <string name="label_kampus">Perguruan tinggi</string>
+    <string name="profile_section_identity">Identitas pengembang</string>
+    <string name="profile_section_academic">Informasi akademik</string>
+    <string name="profile_footer_app">QRious Mobile</string>
+    <string name="profile_footer_course">UAS Pemrograman Mobile</string>
+</resources>
